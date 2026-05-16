@@ -1,0 +1,29 @@
+/* ===RESETEO GENERAL & CONFIGURACIÓN BASE=== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===PALETA DE COLORES (Variables Globales)=== */
+:root {
+    --cream: #f5f0e8;
+    --dark: #1a1410;
+    --brown: #6b4c2a;
+    --accent: #c8502a;
+    --mid: #8c7355;
+    --ligth-brown: #e8dccb;
+    --blue:#4a90e2;
+    --white:#ffffff;
+    --green: #4ade80;
+    --gray: #c0c0c0;
+}
+
+/* ===ESTILOS BASE (Estructura del Body)=== */
+body {
+    font-family: 'Courier New', monospace;
+    background-color: var(--cream);
+    color: var(--dark);
+    line-height: 1.5;
+    font-size: 16px;
+}

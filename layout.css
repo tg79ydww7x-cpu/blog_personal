@@ -1,0 +1,106 @@
+.contenedor {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    padding: 10px 15px 10px 10px;
+}
+
+aside {
+    width: 30%;
+    display: flex;
+    /* ◄ AGREGA ESTO: Activa el modo Flexbox */
+    flex-direction: column;
+    gap: 15px;
+    /* ◄ AGREGA ESTO: Controla la separación entre las dos tarjetas */
+}
+
+.aside-card--autor {
+    background-color: var(--ligth-brown);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 4px;
+    text-align: center;
+}
+
+.aside-card {
+    background-color: var(--ligth-brown);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 4px;
+    flex-grow: 1;
+    /* ◄ AGREGA ESTO: Hace que la tarjeta crezca hacia abajo */
+}
+
+.aside-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.aside-card a {
+    text-decoration: none;
+    color: var(--dark);
+}
+
+.aside-card a:hover {
+    color: var(--accent);
+}
+
+main{
+    flex: 1;
+    padding-right: 10px;
+    display: flex;
+    /* ◄ AGREGA ESTO */
+    flex-direction: column;
+    /* ◄ AGREGA ESTO */
+}
+
+article {
+    background-color: var(--gray);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0;
+    flex-grow: 1;
+    /* ◄ AGREGA ESTO: Estira el fondo gris al alto total */
+}
+
+figure {
+    background-color: var(--white);
+    height: 150px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+figure div {
+    font-size: 3rem;
+}
+
+figcaption {
+    font-size: 0.99rem;
+    color: var(--brown);
+    margin-top: 0.5rem;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.article-body {
+    color: var(--dark);
+    margin-bottom: 10px;
+    max-width: 1100px;
+    text-align: justify;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+}

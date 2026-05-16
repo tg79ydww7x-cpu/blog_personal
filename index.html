@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog Personal</title>
+    
+    <!-- === favicon === -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+
+    <!-- === icononos del nav === -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- === Aquí enlistamos todos los .css === -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+        <!-- === Header === -->
+         <header>
+            <div class="logo">
+                <span class="logo-icon">&lt;/&gt</span>
+                <div class="logo-text">
+                    <span class="logo-nombre">dev.Blog</span>
+                    <small>Código, diseño y más</small>
+                </div>    
+            </div>
+            <div class="divider"></div>
+            <span class="tagline">Tu referencia visual</span>
+            <div class="header-right">
+            <div class="search-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" placeholder="Buscar...">
+            <div class="user-avatar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                </svg>
+            </div>
+         </header>
+        <!-- === Header === -->
+
+        <!-- === Navigation === -->
+         <nav class="nav">
+            <a href="#"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="#"><i class="fa-solid fa-newspaper"></i> Artículos</a>
+            <a href="#"><i class="fa-solid fa-user"></i> Sobre mí</a>
+            <a href="#"><i class="fa-solid fa-envelope"></i> Contacto</a>
+            <a href="#"><i class="fa-solid fa-code"></i> Proyectos</a>
+            <a href="#"><i class="fa-solid fa-tag"></i> Categorías</a>
+            <a href="#"><i class="fa-solid fa-book"></i> Recursos</a>
+         </nav>
+        <!-- === Navigation === -->
+
+        <!-- === Hero === -->
+        <div class="hero">
+            <span>Bienvenido a mi Blog de Desarrollo Web</span>
+            <h1>Aprende, crea y comparte con la comunidad dev.</h1>
+            <p>Aprendiendo HTML, CSS y mucho más - un proyecto a la vez</p>
+            <button>Empezar a leer</button>
+        </div>
+        <!-- === Hero === -->
+        <div class="contenedor">
+            <!-- === Aside === -->
+                <aside>
+                    <div class="aside-card--autor">
+                        <h3> ✍️ El Autor</h3>
+                        <div class="autor-foto">🧑‍💻</div>
+                        <strong>Luis Gerardo Tijerina Rivera</strong>
+                        <span>Developer en aprendizaje</span>
+                    </div>
+                
+                    <div class="aside-card">
+                        <h3>📂 Categorías</h3>
+                        <ul>
+                            <li>
+                                <a href="#">HTML</a>
+                            </li>
+                            <li>
+                                <a href="#">CSS</a>
+                            </li>
+                            <li>
+                                <a href="#">JavaScript</a>
+                            </li>
+                            <li>
+                                <a href="#">Ruby on Rails</a>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            <!-- === Aside === -->
+        <!-- === Main === -->
+         <main>
+            <!-- === Article === -->
+            <article>
+                <figure>
+                    <div><i class="fa-solid fa-code"></i></div>
+                    <figcaption>HTML</figcaption>
+                </figure>
+
+                <div class="article-body">
+                    <h2>¿Cómo Empezar con HTML?</h2>
+                    <p>HTML (Lenguaje de Marcado de Hipertexto) es el lenguaje de marcado estándar para crear páginas web. Aprende los conceptos básicos y comienza a construir tu primera página web.</p>
+                    <p>Comenzaremos con la estructura básica de un documento HTML, incluyendo etiquetas como <code>&lt;html&gt;</code>,
+                    <code>&lt;head&gt;</code> y <code>&lt;body&gt;</code>. Luego, exploraremos cómo agregar texto, imágenes y enlaces
+                    para hacer tu página más atractiva.</p>
+                </div>
+            </article>
+            <!-- === Article === -->
+         </main>
+        <!-- === Main === -->
+         </div>
+
+         <footer>
+            <p>&copy; 2026 dev.Blog. Todos los derechos reservados.</p>
+             <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+         </footer>
+</body>
+</html>
